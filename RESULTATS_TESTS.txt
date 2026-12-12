@@ -1,0 +1,36 @@
+test_consommateur_attend_puis_se_reveille (test_file.TestFile.test_consommateur_attend_puis_se_reveille)
+Le consommateur dort sur une file vide et se réveille à l'arrivée d'une demande. ... ok
+test_ids_uniques_avec_producteurs_concurrents (test_file.TestFile.test_ids_uniques_avec_producteurs_concurrents) ... ok
+test_priorite_puis_arrivee (test_file.TestFile.test_priorite_puis_arrivee)
+Priorité 1 d'abord ; à priorité égale, premier arrivé d'abord. ... ok
+test_trois_processus_un_seul_serveur (test_hopitaux.TestHopitaux.test_trois_processus_un_seul_serveur) ... Hôpital A : demande n°1 (priorité 1)
+Hôpital A : demande n°3 (priorité 1)
+Hôpital C : demande n°2 (priorité 3)
+Hôpital C : demande n°4 (priorité 3)
+Hôpital B : demande n°5 (priorité 2)
+Hôpital B : demande n°6 (priorité 2)
+ok
+test_arret_file_vide (test_priorite_transport.TestPrioriteTransport.test_arret_file_vide) ... ok
+test_urgence_avant_normales (test_priorite_transport.TestPrioriteTransport.test_urgence_avant_normales) ... ok
+test_cinq_hopitaux_en_meme_temps (test_reseau.TestReseau.test_cinq_hopitaux_en_meme_temps)
+5 clients simultanés (5 threads serveur) : aucune poche perdue ou doublée. ... ok
+test_demande_livree (test_reseau.TestReseau.test_demande_livree) ... ok
+test_demande_refusee_sans_retrait (test_reseau.TestReseau.test_demande_refusee_sans_retrait) ... ok
+test_don (test_reseau.TestReseau.test_don) ... ok
+test_requetes_invalides (test_reseau.TestReseau.test_requetes_invalides) ... ok
+test_derniere_poche (test_stock.TestStock.test_derniere_poche)
+20 threads veulent la même unique poche. ... 
+Sans Lock : 20 réservations pour 1 poche | Avec Lock : 1
+ok
+test_dons_et_reservations (test_stock.TestStock.test_dons_et_reservations)
+50 dons et 50 réservations simultanés : le total reste exact. ... ok
+test_refus_sans_retrait (test_stock.TestStock.test_refus_sans_retrait) ... ok
+test_six_livraisons_deux_vehicules (test_transport.TestTransport.test_six_livraisons_deux_vehicules)
+6 livraisons à faire, 2 véhicules : jamais plus de 2 en route en même temps. ... 
+Maximum de livraisons simultanées : 2
+ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 2.666s
+
+OK
